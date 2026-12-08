@@ -11,9 +11,9 @@ import javax.faces.bean.ManagedBean;
 @ApplicationScoped
 public class CarService {
      
-    private final static String[] colors;
+    private static final String[] colors;
      
-    private final static String[] brands;
+    private static final String[] brands;
      
     static {
         colors = new String[10];
