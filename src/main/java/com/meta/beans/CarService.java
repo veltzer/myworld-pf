@@ -11,34 +11,34 @@ import javax.faces.bean.ManagedBean;
 @ApplicationScoped
 public class CarService {
      
-    private static final String[] colors;
+    private static final String[] COLORS;
      
-    private static final String[] brands;
+    private static final String[] BRANDS;
      
     static {
-        colors = new String[10];
-        colors[0] = "Black";
-        colors[1] = "White";
-        colors[2] = "Green";
-        colors[3] = "Red";
-        colors[4] = "Blue";
-        colors[5] = "Orange";
-        colors[6] = "Silver";
-        colors[7] = "Yellow";
-        colors[8] = "Brown";
-        colors[9] = "Maroon";
+        COLORS = new String[10];
+        COLORS[0] = "Black";
+        COLORS[1] = "White";
+        COLORS[2] = "Green";
+        COLORS[3] = "Red";
+        COLORS[4] = "Blue";
+        COLORS[5] = "Orange";
+        COLORS[6] = "Silver";
+        COLORS[7] = "Yellow";
+        COLORS[8] = "Brown";
+        COLORS[9] = "Maroon";
          
-        brands = new String[10];
-        brands[0] = "BMW";
-        brands[1] = "Mercedes";
-        brands[2] = "Volvo";
-        brands[3] = "Audi";
-        brands[4] = "Renault";
-        brands[5] = "Fiat";
-        brands[6] = "Volkswagen";
-        brands[7] = "Honda";
-        brands[8] = "Jaguar";
-        brands[9] = "Ford";
+        BRANDS = new String[10];
+        BRANDS[0] = "BMW";
+        BRANDS[1] = "Mercedes";
+        BRANDS[2] = "Volvo";
+        BRANDS[3] = "Audi";
+        BRANDS[4] = "Renault";
+        BRANDS[5] = "Fiat";
+        BRANDS[6] = "Volkswagen";
+        BRANDS[7] = "Honda";
+        BRANDS[8] = "Jaguar";
+        BRANDS[9] = "Ford";
     }
      
     public List<Car> createCars(int size) {
@@ -59,11 +59,11 @@ public class CarService {
     }
      
     private String getRandomColor() {
-        return colors[(int) (Math.random() * 10)];
+        return COLORS[(int) (Math.random() * 10)];
     }
      
     private String getRandomBrand() {
-        return brands[(int) (Math.random() * 10)];
+        return BRANDS[(int) (Math.random() * 10)];
     }
      
     public int getRandomPrice() {
@@ -75,10 +75,10 @@ public class CarService {
     }
  
     public List<String> getColors() {
-        return Arrays.asList(colors);
+        return Arrays.asList(COLORS);
     }
      
     public List<String> getBrands() {
-        return Arrays.asList(brands);
+        return Arrays.asList(BRANDS);
     }
 }
