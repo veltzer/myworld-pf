@@ -14,11 +14,14 @@ import javax.faces.bean.SessionScoped;
 @SessionScoped
 public class BasicView implements Serializable {
 	
+    String carId;
 	private final Logger log =
 	          Logger.getLogger(this.getClass().getName());
      
     private List<Car> cars;
-    String carId;
+
+	@ManagedProperty("#{carService}")
+    private CarService service;
 
     public String getCarId() {
 		return carId;
@@ -28,9 +31,6 @@ public class BasicView implements Serializable {
 		log.info("setting car id to "+carId);
 		this.carId = carId;
 	}
-
-	@ManagedProperty("#{carService}")
-    private CarService service;
  
     @PostConstruct
     public void init() {

@@ -1,6 +1,12 @@
 package com.meta.beans;
 
 public class Car {
+	private String id;
+	private String brand;
+	private int year;
+	private String color;
+	private int price;
+	private boolean soldState;
 	public Car(String id, String brand, int year, String color, int price, boolean soldState) {
 		super();
 		this.id = id;
@@ -46,11 +52,5 @@ public class Car {
 	public void setPrice(int price) {
 		this.price = price;
 	}
-	private String id;
-	private String brand;
-	private int year;
-	private String color;
-	private int price;
-	private boolean soldState;
 
 }
